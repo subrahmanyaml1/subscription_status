@@ -4,9 +4,9 @@ import numpy as np
 import pickle
 
 # load
-model  = pickle.load(open('model.pkl',  'rb'))
-enc    = pickle.load(open('enc.pkl',    'rb'))
-scaler = pickle.load(open('scaler.pkl', 'rb'))
+model  = pickle.load(open('model_new.pkl',  'rb'))
+enc    = pickle.load(open('enc_new.pkl',    'rb'))
+scaler = pickle.load(open('scaler_new.pkl', 'rb'))
 
 st.set_page_config(page_title="Spotify Predictor", layout="centered")
 st.title("🎵 Spotify Subscription Predictor")
